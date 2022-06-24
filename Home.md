@@ -5,5 +5,5 @@ Team Members:
 * [Fairuz Ahmed Tuna](https://github.com/Tuna543)
 
 Project Part
-* [Problem Description](https://github.com/Tuna543/ToDo-App/blob/main/README.md)
+* [Problem Description](https://github.com/Tuna543/ToDo-App/wiki/Problem-Description)
 * [User Interface Mockup](https://github.com/Tuna543/ToDo-App/wiki/User-Interface-Mockup)
