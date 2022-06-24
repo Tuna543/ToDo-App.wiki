@@ -1,8 +1,8 @@
 Welcome to the ToDo-App wiki!
 
-![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/WhatsApp%20Image%202022-06-17%20at%208.19.41%20PM.jpeg)
-![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/WhatsApp%20Image%202022-06-17%20at%208.19.41%20PM%20(5).jpeg)
-![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/WhatsApp%20Image%202022-06-17%20at%208.19.41%20PM%20(1).jpeg)
-![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/WhatsApp%20Image%202022-06-17%20at%208.19.41%20PM%20(4).jpeg)
-![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/WhatsApp%20Image%202022-06-17%20at%208.19.41%20PM%20(3).jpeg)
-![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/WhatsApp%20Image%202022-06-17%20at%208.55.21%20PM.jpeg)
+![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/Splash%20screen.jpeg)
+![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/Adding%20task.jpeg)
+![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/Task%20details.jpeg)
+![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/Worklist.jpeg)
+![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/Completing%20task.jpeg)
+![](https://github.com/Tuna543/ToDo-App/blob/main/wiki%20images/Deleting%20task.jpeg)
